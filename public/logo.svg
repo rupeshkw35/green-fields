@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 44" fill="none">
+  <g>
+    <path d="M22 4C16.2 9.2 14.4 16.2 18.2 21.8C19.8 24.1 22 25.4 22 25.4C22 25.4 24.2 24.1 25.8 21.8C29.6 16.2 27.8 9.2 22 4Z" fill="#5EA631"/>
+    <path d="M9.5 14.5C9.2 20.8 13.1 26.2 18.8 27.8C20.6 28.3 22 28.1 22 28.1C22 28.1 21.5 24.5 19.3 21.1C16.6 17 12.6 15.1 9.5 14.5Z" fill="#7AC13B"/>
+    <path d="M34.5 14.5C31.4 15.1 27.4 17 24.7 21.1C22.5 24.5 22 28.1 22 28.1C22 28.1 23.4 28.3 25.2 27.8C30.9 26.2 34.8 20.8 34.5 14.5Z" fill="#468A29"/>
+    <path d="M22 24.5V39" stroke="#468A29" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M16.5 31.5C18.8 31.5 20.7 32.8 22 34.8C23.3 32.8 25.2 31.5 27.5 31.5" stroke="#5EA631" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+  <text x="46" y="25" fill="#163322" font-family="'Plus Jakarta Sans', 'Inter', Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="-0.02em">GreenFields</text>
+  <text x="47" y="36.5" fill="#4F6357" font-family="'Plus Jakarta Sans', 'Inter', Arial, sans-serif" font-size="6.4" font-weight="600" letter-spacing="0.16em">FARMING FOR A BRIGHTER TOMORROW</text>
+</svg>

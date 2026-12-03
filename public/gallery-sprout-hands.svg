@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <defs>
+    <linearGradient id="earthBg" x1="0" y1="0" x2="640" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6A533E"/>
+      <stop offset="100%" stop-color="#3E2E21"/>
+    </linearGradient>
+    <radialGradient id="sunHalo" cx="0.5" cy="0.32" r="0.48">
+      <stop offset="0%" stop-color="#F6E5B2" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#6A533E" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#earthBg)"/>
+  <rect width="640" height="360" fill="url(#sunHalo)"/>
+  <path d="M168 232C168 182 212 162 248 182L284 205C308 220 332 220 356 205L392 182C428 162 472 182 472 232C472 292 406 336 320 336C234 336 168 292 168 232Z" fill="#DDA982"/>
+  <path d="M196 226C196 196 224 184 252 198L292 220C310 230 330 230 348 220L388 198C416 184 444 196 444 226C444 274 390 310 320 310C250 310 196 274 196 226Z" fill="#E8B994"/>
+  <ellipse cx="320" cy="226" rx="94" ry="56" fill="#4A3321"/>
+  <path d="M236 228C252 196 286 182 320 182C354 182 388 196 404 228C378 248 350 256 320 256C290 256 262 248 236 228Z" fill="#3B2718"/>
+  <path d="M320 212V126" stroke="#5EA631" stroke-width="7" stroke-linecap="round"/>
+  <path d="M320 156C276 146 250 116 254 78C294 84 318 114 320 156Z" fill="#7AC13B"/>
+  <path d="M320 142C364 132 390 102 386 64C346 70 322 100 320 142Z" fill="#63AD35"/>
+</svg>

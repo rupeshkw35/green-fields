@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" fill="none">
+  <defs>
+    <linearGradient id="farmSky" x1="0" y1="0" x2="0" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D7E7D0"/>
+      <stop offset="55%" stop-color="#A7C97B"/>
+      <stop offset="100%" stop-color="#5B8E32"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="320" fill="url(#farmSky)"/>
+  <ellipse cx="160" cy="86" rx="96" ry="22" fill="#B58A54"/>
+  <path d="M108 82C112 46 132 34 160 34C188 34 208 46 212 82H108Z" fill="#C49A62"/>
+  <path d="M108 76H212" stroke="#6E4E2E" stroke-width="5"/>
+  <path d="M98 110C96 146 92 178 106 196H214C228 178 224 146 222 110H98Z" fill="#4B2F20"/>
+  <ellipse cx="160" cy="126" rx="44" ry="50" fill="#E0AC84"/>
+  <path d="M142 138C149 148 171 148 178 138" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="143" cy="116" r="3.5" fill="#2B1B12"/>
+  <circle cx="177" cy="116" r="3.5" fill="#2B1B12"/>
+  <path d="M135 108C140 105 147 105 151 108M169 108C173 105 180 105 185 108" stroke="#3B2316" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M84 320C90 242 118 208 160 208C202 208 230 242 236 320H84Z" fill="#3D5944"/>
+  <path d="M136 208L160 250L184 208H136Z" fill="#E6D2B8"/>
+</svg>

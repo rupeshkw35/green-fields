@@ -1,0 +1,351 @@
+{
+  "NexOilGas": {
+    "sections": {
+      "Header": {
+        "variants": {
+          "NexOilGasHeader1": {
+            "logo": "/logo.webp",
+            "logoAlt": "GreenFields",
+            "links": [
+              {
+                "name": "Home",
+                "href": "/#home"
+              },
+              {
+                "name": "About",
+                "href": "/#about"
+              },
+              {
+                "name": "Services",
+                "href": "/#services"
+              },
+              {
+                "name": "Gallery",
+                "href": "/#gallery"
+              },
+              {
+                "name": "Testimonials",
+                "href": "/#testimonials"
+              },
+              {
+                "name": "FAQ",
+                "href": "/#faq"
+              }
+            ],
+            "button": "Contact",
+            "buttonHref": "/#contact"
+          }
+        }
+      },
+      "Hero": {
+        "variants": {
+          "NexOilGasHero1": {
+            "eyebrow": "HEALTHY SOIL • BETTER FOOD • A GREENER FUTURE",
+            "titleLines": [
+              "Sustainable Farming",
+              "for a Healthier Tomorrow"
+            ],
+            "description": "We grow nutritious food, restore the land and support farming communities with sustainable, long-term solutions.",
+            "primaryButton": {
+              "text": "Our Services",
+              "href": "/#services"
+            },
+            "secondaryButton": {
+              "text": "Learn More",
+              "href": "/#about"
+            },
+            "image": "/hero-farm.jpg",
+            "imageAlt": "Farmer overlooking lush sunlit green crop fields at sunrise",
+            "decorativeLeafImage": "/hero-leaves.svg",
+            "decorativeLeafAlt": "Green botanical leaves"
+          }
+        }
+      },
+      "About": {
+        "variants": {
+          "NexOilGasAbout1": {
+            "eyebrow": "ABOUT US",
+            "titleLines": [
+              "Real Farmers.",
+              "Lasting Impact."
+            ],
+            "description": "GreenFields was founded with a simple belief: healthy soil grows healthy communities. We work side by side with farmers to build more resilient farms, stronger local economies and a greener planet.",
+            "image": "/about-farmer.jpg",
+            "imageAlt": "Smiling farmer standing in sunlit green fields",
+            "accentImage": "/about-leaf-accent.svg",
+            "accentAlt": "Decorative botanical leaf backdrop",
+            "stats": [
+              {
+                "value": "500+",
+                "label": "Farms Supported",
+                "icon": "sprout"
+              },
+              {
+                "value": "120K+",
+                "label": "Acres of Sustainable Land",
+                "icon": "users"
+              }
+            ]
+          }
+        }
+      },
+      "Services": {
+        "variants": {
+          "NexOilGasServices1": {
+            "eyebrow": "OUR SERVICES",
+            "titleLines": [
+              "Practical Solutions for",
+              "Thriving Farms"
+            ],
+            "description": "From seed to market, we provide the expertise, resources and support farmers need to grow sustainably and profitably.",
+            "backgroundAccentImage": "/services-leaf-bg.svg",
+            "backgroundAccentAlt": "Decorative botanical foliage",
+            "items": [
+              {
+                "title": "Crop Production",
+                "description": "High-quality seeds, modern techniques, and expert guidance for better yields.",
+                "image": "/service-crop-production.jpg",
+                "imageAlt": "Sunlit rows of healthy green crops growing in dark fertile soil",
+                "icon": "sprout",
+                "linkText": "Learn More",
+                "href": "/services/crop-production"
+              },
+              {
+                "title": "Farm Consulting",
+                "description": "Personalized advice to improve productivity, efficiency and resilience.",
+                "image": "/hero-farm.jpg",
+                "imageAlt": "Agronomist inspecting green crop fields with a digital tablet",
+                "icon": "users",
+                "linkText": "Learn More",
+                "href": "/services/farm-consulting"
+              },
+              {
+                "title": "Sustainable Supply",
+                "description": "Connecting farms to responsible markets and fair opportunities.",
+                "image": "/service.webp",
+                "imageAlt": "Wooden harvest crate filled with freshly picked leafy greens, tomatoes, peppers, and cucumbers",
+                "icon": "plant",
+                "linkText": "Learn More",
+                "href": "/services/sustainable-supply"
+              }
+            ]
+          }
+        }
+      },
+      "Gallery": {
+        "variants": {
+          "NexOilGasGallery1": {
+            "eyebrow": "OUR GALLERY",
+            "title": "Life on the Farm",
+            "ctaText": "View All Photos",
+            "ctaHref": "/gallery",
+            "closeLabel": "Close",
+            "items": [
+              {
+                "image": "/gallery-6.webp",
+                "imageAlt": "Sunlit young green corn rows stretching toward a misty golden sunrise",
+                "caption": "Morning Sunlight Across Growing Crops",
+                "layout": "tall-wide"
+              },
+              {
+                "image": "/gallery-1.webp",
+                "imageAlt": "Red tractor cultivating lush green crop rows against distant hills",
+                "caption": "Precision Field Cultivation",
+                "layout": "stacked"
+              },
+              {
+                "image": "/gallery-5.webp",
+                "imageAlt": "Young green crop sprout emerging from dark fertile soil in morning light",
+                "caption": "Nurturing Healthy Living Soil",
+                "layout": "stacked"
+              },
+              {
+                "image": "/gallery-2.webp",
+                "imageAlt": "Curved green crop rows with field sprayer and distant forested hills",
+                "caption": "Expansive Regenerative Fields",
+                "layout": "tall"
+              },
+              {
+                "image": "/gallery-4.webp",
+                "imageAlt": "Classic red barn and two silver silos beside green pasture",
+                "caption": "Community Harvest & Storage",
+                "layout": "stacked"
+              },
+              {
+                "image": "/gallery-3.webp",
+                "imageAlt": "Three young orchard saplings planted across rolling green pasture",
+                "caption": "Growing Trees for Tomorrow",
+                "layout": "stacked"
+              }
+            ]
+          }
+        }
+      },
+      "Testimonials": {
+        "variants": {
+          "NexOilGasTestimonials1": {
+            "eyebrow": "TESTIMONIALS",
+            "title": "What Our Farmers Say",
+            "backgroundAccentImage": "/services-leaf-bg.svg",
+            "backgroundAccentAlt": "Decorative botanical foliage",
+            "previousLabel": "Previous testimonial",
+            "nextLabel": "Next testimonial",
+            "items": [
+              {
+                "quote": "\"GreenFields gave us the knowledge and support we needed to transition to more sustainable practices. Our yields are better, our soil is healthier, and our farm is stronger than ever.\"",
+                "name": "Maria Lopez",
+                "role": "Valley View Organic Farm",
+                "avatar": "/testimonial.webp",
+                "avatarAlt": "Tractor cultivating healthy green crop rows at Valley View Organic Farm"
+              },
+              {
+                "quote": "\"Partnering with GreenFields transformed our irrigation and soil management plan. We reduced water waste while improving harvest consistency across every season.\"",
+                "name": "Rajesh Patel",
+                "role": "Suncrest Family Growers",
+                "avatar": "/about-farmer.jpg",
+                "avatarAlt": "Smiling farmer Rajesh Patel standing in green crop fields"
+              },
+              {
+                "quote": "\"Direct market connections and fair pricing gave our cooperative stability to invest in regenerative cover crops and pass healthier land to the next generation.\"",
+                "name": "Daniel Brooks",
+                "role": "Meadowbrook Co-op",
+                "avatar": "/hero-farm.jpg",
+                "avatarAlt": "Farmer Daniel Brooks inspecting sunlit fields with a tablet"
+              }
+            ]
+          }
+        }
+      },
+      "FAQ": {
+        "variants": {
+          "NexOilGasFaq1": {
+            "eyebrow": "FAQ",
+            "title": "Common Questions",
+            "description": "Find quick answers to the most common questions about our services, farming practices and how we work with growers.",
+            "items": [
+              {
+                "question": "What types of crops do you support?",
+                "answer": "We support a wide range of grains, vegetables, legumes, cover crops, and specialty orchard produce, tailoring soil and seed recommendations to each farm's climate and acreage."
+              },
+              {
+                "question": "How can I work with your consulting team?",
+                "answer": "Reach out through our Contact page to schedule an initial farm assessment. Our agronomists visit your fields, review soil health and irrigation, and build a practical seasonal action plan."
+              },
+              {
+                "question": "Do you help with organic certification?",
+                "answer": "Yes. We guide growers through soil transition timelines, documentation, approved natural inputs, and inspection readiness so certification stays straightforward."
+              },
+              {
+                "question": "What are your delivery and supply options?",
+                "answer": "We coordinate scheduled regional pickups, cold-chain transport, and direct wholesale partnerships with local grocers, food hubs, and sustainable supply buyers."
+              }
+            ]
+          }
+        }
+      },
+      "Contact": {
+        "variants": {
+          "NexOilGasContact1": {
+            "image": "/service-crop-production.jpg",
+            "imageAlt": "Sunlit green crop rows stretching toward the morning sun",
+            "overlayLines": [
+              "Let's grow",
+              "together!"
+            ],
+            "eyebrow": "CONTACT US",
+            "title": "Get in Touch",
+            "description": "Have a question or ready to get started? We'd love to hear from you.",
+            "infoItems": [
+              {
+                "icon": "phone",
+                "text": "+1 000-000-000",
+                "href": "tel:+1000000000"
+              },
+              {
+                "icon": "mail",
+                "text": "info@xyz.com",
+                "href": "mailto:info@xyz.com"
+              },
+              {
+                "icon": "pin",
+                "text": "450 Meadow Road, Des Moines, IA 50309, USA",
+                "href": "https://maps.google.com/?q=450+Meadow+Road,+Des+Moines,+IA+50309,+USA"
+              }
+            ],
+            "form": {
+              "namePlaceholder": "Name",
+              "emailPlaceholder": "Email",
+              "messagePlaceholder": "Message",
+              "submitText": "Send Message",
+              "successMessage": "Thank you! Your message has been received."
+            }
+          }
+        }
+      },
+      "Footer": {
+        "variants": {
+          "NexOilGasFooter1": {
+            "logo": "/footer-logo.webp",
+            "logoAlt": "GreenFields",
+            "links": [
+              {
+                "name": "Home",
+                "href": "/#home"
+              },
+              {
+                "name": "About",
+                "href": "/#about"
+              },
+              {
+                "name": "Services",
+                "href": "/#services"
+              },
+              {
+                "name": "Gallery",
+                "href": "/#gallery"
+              },
+              {
+                "name": "Testimonials",
+                "href": "/#testimonials"
+              },
+              {
+                "name": "FAQ",
+                "href": "/#faq"
+              }
+            ],
+            "social": [
+              {
+                "name": "Facebook",
+                "icon": "facebook",
+                "href": "https://www.facebook.com/"
+              },
+              {
+                "name": "Instagram",
+                "icon": "instagram",
+                "href": "https://www.instagram.com/"
+              },
+              {
+                "name": "YouTube",
+                "icon": "youtube",
+                "href": "https://www.youtube.com/"
+              },
+              {
+                "name": "LinkedIn",
+                "icon": "linkedin",
+                "href": "https://www.linkedin.com/"
+              }
+            ],
+            "copyright": "© 2025 GreenFields. All rights reserved.",
+            "poweredBy": {
+              "prefix": "Powered by",
+              "name": "Lestow",
+              "href": "https://lestow.com/"
+            },
+            "decorativeLeafImage": "/footer-leaves.svg",
+            "decorativeLeafAlt": "Green botanical leaves"
+          }
+        }
+      }
+    }
+  }
+}

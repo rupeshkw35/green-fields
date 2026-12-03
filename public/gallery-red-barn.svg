@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <defs>
+    <linearGradient id="barnSky" x1="0" y1="0" x2="0" y2="215" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6FAEE0"/>
+      <stop offset="100%" stop-color="#CFE5F5"/>
+    </linearGradient>
+    <linearGradient id="barnField" x1="0" y1="205" x2="0" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6AA832"/>
+      <stop offset="100%" stop-color="#3C7021"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#barnSky)"/>
+  <ellipse cx="155" cy="76" rx="74" ry="24" fill="#FFFFFF" opacity="0.75"/>
+  <ellipse cx="485" cy="64" rx="88" ry="26" fill="#FFFFFF" opacity="0.7"/>
+  <path d="M0 195C110 170 210 176 320 192C440 172 545 176 640 192V225H0V195Z" fill="#5D8D46"/>
+  <rect y="205" width="640" height="155" fill="url(#barnField)"/>
+  <path d="M0 345L260 205M70 355L290 205M165 355L320 205M270 355L350 205M375 355L380 205M485 355L410 205M590 355L440 205" stroke="#8DC847" stroke-width="4" opacity="0.4"/>
+  <g transform="translate(230 92)">
+    <rect x="0" y="34" width="32" height="84" rx="4" fill="#B0BCC2"/>
+    <path d="M0 34C0 18 32 18 32 34H0Z" fill="#D2DCE0"/>
+    <rect x="36" y="42" width="28" height="76" rx="4" fill="#9AA8AF"/>
+    <path d="M36 42C36 28 64 28 64 42H36Z" fill="#C4D0D5"/>
+    <polygon points="104,54 178,24 252,54 252,118 104,118" fill="#A63429"/>
+    <polygon points="96,56 178,20 260,56 254,64 178,30 102,64" fill="#5E231D"/>
+    <rect x="156" y="76" width="44" height="42" fill="#84261E" stroke="#F4EFE6" stroke-width="3"/>
+    <path d="M156 76L200 118M200 76L156 118" stroke="#F4EFE6" stroke-width="2.5"/>
+    <rect x="170" y="48" width="16" height="16" fill="#F4EFE6"/>
+  </g>
+</svg>
