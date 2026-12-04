@@ -287,6 +287,8 @@
           "NexOilGasFooter1": {
             "logo": "/footer-logo.webp",
             "logoAlt": "GreenFields",
+            "description": "Growing a greener future through regenerative farming, lasting partnerships, and genuine care for the land.",
+            "linksTitle": "Quick Links",
             "links": [
               {
                 "name": "Home",
@@ -313,6 +315,24 @@
                 "href": "/#faq"
               }
             ],
+            "contactTitle": "Get in Touch",
+            "contactItems": [
+              {
+                "icon": "phone",
+                "text": "+1 000-000-000",
+                "href": "tel:+1000000000"
+              },
+              {
+                "icon": "mail",
+                "text": "info@xyz.com",
+                "href": "mailto:info@xyz.com"
+              },
+              {
+                "icon": "pin",
+                "text": "450 Meadow Road, Des Moines, IA 50309, USA",
+                "href": "https://maps.google.com/?q=450+Meadow+Road,+Des+Moines,+IA+50309,+USA"
+              }
+            ],
             "social": [
               {
                 "name": "Facebook",
@@ -335,7 +355,7 @@
                 "href": "https://www.linkedin.com/"
               }
             ],
-            "copyright": "© 2025 GreenFields. All rights reserved.",
+            "copyright": "© 2026 GreenFields. All rights reserved.",
             "poweredBy": {
               "prefix": "Powered by",
               "name": "Lestow",

@@ -198,7 +198,11 @@ export interface FooterPoweredBy {
 export interface FooterVariantContent {
   logo: string;
   logoAlt: string;
+  description: string;
+  linksTitle: string;
   links: NavLinkItem[];
+  contactTitle: string;
+  contactItems: ContactInfoItem[];
   social: SocialLinkItem[];
   copyright: string;
   poweredBy: FooterPoweredBy;
