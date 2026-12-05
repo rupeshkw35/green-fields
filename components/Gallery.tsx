@@ -276,72 +276,13 @@ export default function Gallery() {
                 </p>
               </div>
 
-              <div className="flex items-center gap-2">
-                <button
-                  type="button"
-                  onClick={() =>
-                    setActiveIndex(
-                      (prev) =>
-                        prev === null
-                          ? 0
-                          : (prev - 1 + galleryData.items.length) %
-                            galleryData.items.length
-                    )
-                  }
-                  aria-label={galleryData.previousLabel}
-                  className="inline-flex h-8 w-8 items-center justify-center rounded-full bg-[#EEF4E6] text-[#144630] transition-colors duration-200 hover:bg-[#76B52B] hover:text-white"
-                >
-                  <svg
-                    aria-hidden="true"
-                    viewBox="0 0 16 16"
-                    fill="none"
-                    className="h-3.5 w-3.5"
-                  >
-                    <path
-                      d="M12.5 8h-9M7 4.5 3.5 8 7 11.5"
-                      stroke="currentColor"
-                      strokeWidth="1.65"
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                    />
-                  </svg>
-                </button>
-                <button
-                  type="button"
-                  onClick={() =>
-                    setActiveIndex(
-                      (prev) =>
-                        prev === null
-                          ? 0
-                          : (prev + 1) % galleryData.items.length
-                    )
-                  }
-                  aria-label={galleryData.nextLabel}
-                  className="inline-flex h-8 w-8 items-center justify-center rounded-full bg-[#EEF4E6] text-[#144630] transition-colors duration-200 hover:bg-[#76B52B] hover:text-white"
-                >
-                  <svg
-                    aria-hidden="true"
-                    viewBox="0 0 16 16"
-                    fill="none"
-                    className="h-3.5 w-3.5"
-                  >
-                    <path
-                      d="M3.5 8h9M9 4.5 12.5 8 9 11.5"
-                      stroke="currentColor"
-                      strokeWidth="1.65"
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                    />
-                  </svg>
-                </button>
-                <button
-                  type="button"
-                  onClick={() => setActiveIndex(null)}
-                  className="rounded-full bg-[#EEF4E6] px-4 py-1.5 text-[13px] font-semibold text-[#144630] transition-colors duration-200 hover:bg-[#76B52B] hover:text-white"
-                >
-                  {galleryData.closeLabel}
-                </button>
-              </div>
+              <button
+                type="button"
+                onClick={() => setActiveIndex(null)}
+                className="rounded-full bg-[#EEF4E6] px-4 py-1.5 text-[13px] font-semibold text-[#144630] transition-colors duration-200 hover:bg-[#76B52B] hover:text-white"
+              >
+                {galleryData.closeLabel}
+              </button>
             </div>
           </div>
         </div>
