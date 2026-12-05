@@ -184,13 +184,13 @@ export default function Gallery() {
         </div>
       </div>
 
-      {activePhoto && (
+      {activePhoto && activeIndex !== null && (
         <div
           role="dialog"
           aria-modal="true"
           aria-label={activePhoto.imageAlt}
           onClick={() => setActiveIndex(null)}
-          className="fixed inset-0 z-50 flex items-center justify-center bg-[#0C2015]/80 p-4 backdrop-blur-sm transition-opacity duration-300"
+          className="fixed inset-0 z-50 flex items-center justify-center bg-[#0C2015]/85 p-4 backdrop-blur-sm transition-opacity duration-300"
         >
           <div
             onClick={(event) => event.stopPropagation()}
@@ -198,24 +198,150 @@ export default function Gallery() {
           >
             <div className="relative aspect-[16/10] w-full bg-[#EFF4EA]">
               <Image
+                key={activePhoto.image}
                 src={activePhoto.image}
                 alt={activePhoto.imageAlt}
                 fill
                 sizes="90vw"
                 className="object-cover"
               />
-            </div>
-            <div className="flex items-center justify-between gap-4 px-5 py-3.5">
-              <p className="text-[14px] font-semibold text-[#144630]">
-                {activePhoto.caption}
-              </p>
+
               <button
                 type="button"
-                onClick={() => setActiveIndex(null)}
-                className="rounded-full bg-[#EEF4E6] px-4 py-1.5 text-[13px] font-semibold text-[#144630] transition-colors duration-200 hover:bg-[#76B52B] hover:text-white"
+                onClick={() =>
+                  setActiveIndex(
+                    (prev) =>
+                      prev === null
+                        ? 0
+                        : (prev - 1 + galleryData.items.length) %
+                          galleryData.items.length
+                  )
+                }
+                aria-label={galleryData.previousLabel}
+                className="absolute top-1/2 left-3 z-10 inline-flex h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full bg-[#0C2015]/60 text-white backdrop-blur-sm transition-all duration-200 hover:scale-105 hover:bg-[#76B52B] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white sm:left-4 sm:h-11 sm:w-11"
               >
-                {galleryData.closeLabel}
+                <svg
+                  aria-hidden="true"
+                  viewBox="0 0 16 16"
+                  fill="none"
+                  className="h-4 w-4"
+                >
+                  <path
+                    d="M12.5 8h-9M7 4.5 3.5 8 7 11.5"
+                    stroke="currentColor"
+                    strokeWidth="1.8"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                  />
+                </svg>
               </button>
+
+              <button
+                type="button"
+                onClick={() =>
+                  setActiveIndex(
+                    (prev) =>
+                      prev === null
+                        ? 0
+                        : (prev + 1) % galleryData.items.length
+                  )
+                }
+                aria-label={galleryData.nextLabel}
+                className="absolute top-1/2 right-3 z-10 inline-flex h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full bg-[#0C2015]/60 text-white backdrop-blur-sm transition-all duration-200 hover:scale-105 hover:bg-[#76B52B] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white sm:right-4 sm:h-11 sm:w-11"
+              >
+                <svg
+                  aria-hidden="true"
+                  viewBox="0 0 16 16"
+                  fill="none"
+                  className="h-4 w-4"
+                >
+                  <path
+                    d="M3.5 8h9M9 4.5 12.5 8 9 11.5"
+                    stroke="currentColor"
+                    strokeWidth="1.8"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                  />
+                </svg>
+              </button>
+            </div>
+
+            <div className="flex flex-wrap items-center justify-between gap-3 px-5 py-3.5">
+              <div className="flex items-center gap-3">
+                <span className="rounded-full bg-[#EEF4E6] px-2.5 py-0.5 text-[12px] font-semibold text-[#558A28]">
+                  {activeIndex + 1} / {galleryData.items.length}
+                </span>
+                <p className="text-[14px] font-semibold text-[#144630]">
+                  {activePhoto.caption}
+                </p>
+              </div>
+
+              <div className="flex items-center gap-2">
+                <button
+                  type="button"
+                  onClick={() =>
+                    setActiveIndex(
+                      (prev) =>
+                        prev === null
+                          ? 0
+                          : (prev - 1 + galleryData.items.length) %
+                            galleryData.items.length
+                    )
+                  }
+                  aria-label={galleryData.previousLabel}
+                  className="inline-flex h-8 w-8 items-center justify-center rounded-full bg-[#EEF4E6] text-[#144630] transition-colors duration-200 hover:bg-[#76B52B] hover:text-white"
+                >
+                  <svg
+                    aria-hidden="true"
+                    viewBox="0 0 16 16"
+                    fill="none"
+                    className="h-3.5 w-3.5"
+                  >
+                    <path
+                      d="M12.5 8h-9M7 4.5 3.5 8 7 11.5"
+                      stroke="currentColor"
+                      strokeWidth="1.65"
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                    />
+                  </svg>
+                </button>
+                <button
+                  type="button"
+                  onClick={() =>
+                    setActiveIndex(
+                      (prev) =>
+                        prev === null
+                          ? 0
+                          : (prev + 1) % galleryData.items.length
+                    )
+                  }
+                  aria-label={galleryData.nextLabel}
+                  className="inline-flex h-8 w-8 items-center justify-center rounded-full bg-[#EEF4E6] text-[#144630] transition-colors duration-200 hover:bg-[#76B52B] hover:text-white"
+                >
+                  <svg
+                    aria-hidden="true"
+                    viewBox="0 0 16 16"
+                    fill="none"
+                    className="h-3.5 w-3.5"
+                  >
+                    <path
+                      d="M3.5 8h9M9 4.5 12.5 8 9 11.5"
+                      stroke="currentColor"
+                      strokeWidth="1.65"
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                    />
+                  </svg>
+                </button>
+                <button
+                  type="button"
+                  onClick={() => setActiveIndex(null)}
+                  className="rounded-full bg-[#EEF4E6] px-4 py-1.5 text-[13px] font-semibold text-[#144630] transition-colors duration-200 hover:bg-[#76B52B] hover:text-white"
+                >
+                  {galleryData.closeLabel}
+                </button>
+              </div>
             </div>
           </div>
         </div>

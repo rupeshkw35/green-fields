@@ -64,13 +64,20 @@ export interface AboutSection {
 }
 
 export interface ServiceCardItem {
+  slug: string;
   title: string;
+  subtitle: string;
   description: string;
+  overview: string;
+  highlights: string[];
   image: string;
   imageAlt: string;
   icon: string;
   linkText: string;
   href: string;
+  backLabel: string;
+  ctaText: string;
+  ctaHref: string;
 }
 
 export interface ServicesVariantContent {
@@ -101,6 +108,8 @@ export interface GalleryVariantContent {
   ctaText: string;
   ctaHref: string;
   closeLabel: string;
+  previousLabel: string;
+  nextLabel: string;
   items: GalleryPhotoItem[];
 }
 

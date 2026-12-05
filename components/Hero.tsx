@@ -110,8 +110,8 @@ export default function Hero() {
       aria-labelledby="hero-heading"
       className={`${jakarta.className} relative w-full overflow-hidden bg-[#F9FAF3]`}
     >
-      <div className="mx-auto flex w-full max-w-[1280px] flex-col">
-        <div className="relative z-20 flex w-full flex-col justify-center px-6 py-18 sm:px-10 md:px-14 lg:w-[48%] lg:py-[clamp(36px,3.4vw,52px)] lg:pr-8 lg:pl-[max(2.5rem,calc(7.35vw_-_max(0px,(100vw_-_1280px)/2)))]">
+      <div className="mx-auto flex w-full max-w-[1280px] flex-col lg:min-h-[580px] lg:justify-center xl:min-h-[640px]">
+        <div className="relative z-20 flex w-full flex-col justify-center px-6 py-20 sm:px-10 sm:py-24 md:px-14 lg:w-[48%] lg:py-[clamp(84px,7.5vw,116px)] lg:pr-8 lg:pl-[max(2.5rem,calc(7.35vw_-_max(0px,(100vw_-_1280px)/2)))]">
           <div
             className={`mb-4 flex items-center gap-3 ${rise}`}
             style={delay(0)}
@@ -194,7 +194,7 @@ export default function Hero() {
         </div>
 
         <div
-          className={`group relative h-[300px] w-full overflow-hidden transition-[clip-path] duration-[1400ms] ${EASE} motion-reduce:transition-none motion-reduce:[clip-path:inset(0)] sm:h-[380px] lg:absolute lg:inset-y-0 lg:right-0 lg:h-auto lg:w-[56.5%] ${
+          className={`group relative h-[360px] w-full overflow-hidden transition-[clip-path] duration-[1400ms] ${EASE} motion-reduce:transition-none motion-reduce:[clip-path:inset(0)] sm:h-[440px] lg:absolute lg:inset-y-0 lg:right-0 lg:h-auto lg:w-[56.5%] ${
             visible
               ? "[clip-path:inset(0_0_0_0)]"
               : "[clip-path:inset(0_0_0_100%)]"

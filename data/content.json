@@ -102,31 +102,67 @@
             "backgroundAccentAlt": "Decorative botanical foliage",
             "items": [
               {
+                "slug": "crop-production",
                 "title": "Crop Production",
+                "subtitle": "Resilient Seeds, Soil Health & Sustainable Yields",
                 "description": "High-quality seeds, modern techniques, and expert guidance for better yields.",
+                "overview": "Our Crop Production program pairs regionally adapted, high-germination seeds with regenerative soil management and precision irrigation. We work alongside growers from pre-planting soil testing through harvest to boost yield consistency while protecting long-term land fertility.",
+                "highlights": [
+                  "Region-tested, non-GMO and organic seed varieties",
+                  "Soil microbiome testing and cover-crop rotation plans",
+                  "Water-efficient drip and moisture-monitored irrigation",
+                  "Integrated pest management with minimal synthetic inputs"
+                ],
                 "image": "/service-crop-production.jpg",
                 "imageAlt": "Sunlit rows of healthy green crops growing in dark fertile soil",
                 "icon": "sprout",
                 "linkText": "Learn More",
-                "href": "/services/crop-production"
+                "href": "/services/crop-production",
+                "backLabel": "Back to Services",
+                "ctaText": "Get in Touch",
+                "ctaHref": "/#contact"
               },
               {
+                "slug": "farm-consulting",
                 "title": "Farm Consulting",
+                "subtitle": "Data-Driven Agronomy & Practical Field Strategy",
                 "description": "Personalized advice to improve productivity, efficiency and resilience.",
+                "overview": "Every farm has unique soil, microclimate, and market goals. Our agronomists conduct on-site field walks, analyze nutrient profiles, and build actionable seasonal roadmaps that reduce input waste and strengthen farm profitability.",
+                "highlights": [
+                  "Dedicated seasonal field walks and crop health audits",
+                  "Custom nutrient, compost, and soil-amendment schedules",
+                  "Organic transition planning and certification readiness",
+                  "Cost-per-acre optimization and climate-risk planning"
+                ],
                 "image": "/hero-farm.jpg",
                 "imageAlt": "Agronomist inspecting green crop fields with a digital tablet",
                 "icon": "users",
                 "linkText": "Learn More",
-                "href": "/services/farm-consulting"
+                "href": "/services/farm-consulting",
+                "backLabel": "Back to Services",
+                "ctaText": "Get in Touch",
+                "ctaHref": "/#contact"
               },
               {
+                "slug": "sustainable-supply",
                 "title": "Sustainable Supply",
+                "subtitle": "Fair Market Access & Fresh Farm-to-Table Logistics",
                 "description": "Connecting farms to responsible markets and fair opportunities.",
+                "overview": "Growing great produce is only half the journey. Through our Sustainable Supply network, we connect local growers directly with regional grocers, food hubs, and conscious buyers under transparent, fair-pricing agreements.",
+                "highlights": [
+                  "Direct wholesale partnerships with regional markets",
+                  "Coordinated cold-chain pickup and harvest scheduling",
+                  "Transparent, grower-first pricing and multi-season contracts",
+                  "Quality grading, sustainable packaging, and traceability"
+                ],
                 "image": "/service.webp",
                 "imageAlt": "Wooden harvest crate filled with freshly picked leafy greens, tomatoes, peppers, and cucumbers",
                 "icon": "plant",
                 "linkText": "Learn More",
-                "href": "/services/sustainable-supply"
+                "href": "/services/sustainable-supply",
+                "backLabel": "Back to Services",
+                "ctaText": "Get in Touch",
+                "ctaHref": "/#contact"
               }
             ]
           }
@@ -138,8 +174,10 @@
             "eyebrow": "OUR GALLERY",
             "title": "Life on the Farm",
             "ctaText": "View All Photos",
-            "ctaHref": "/gallery",
+            "ctaHref": "/#gallery",
             "closeLabel": "Close",
+            "previousLabel": "Previous photo",
+            "nextLabel": "Next photo",
             "items": [
               {
                 "image": "/gallery-6.webp",
