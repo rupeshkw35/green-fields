@@ -6,6 +6,7 @@ import { useEffect, useRef, useState } from "react";
 import { Plus_Jakarta_Sans } from "next/font/google";
 import rawContent from "@/data/content.json";
 import type { ServicesVariantContent, SiteContent } from "@/data/type";
+import { smoothScrollToHref } from "@/lib/navigation";
 
 const content: SiteContent = rawContent;
 const servicesData: ServicesVariantContent =
@@ -183,7 +184,7 @@ export default function Services() {
         <div className="mt-10 grid grid-cols-1 gap-6 sm:mt-12 md:grid-cols-3 lg:gap-7">
           {servicesData.items.map((item, index) => (
             <article
-              key={item.href}
+              key={item.slug}
               className={`group flex flex-col overflow-hidden rounded-2xl bg-white shadow-[0_6px_28px_rgba(20,70,48,0.045)] transition-[opacity,transform,box-shadow] duration-500 ${EASE} motion-reduce:translate-y-0 motion-reduce:opacity-100 motion-reduce:transition-none ${HOVER}:hover:-translate-y-1.5 ${HOVER}:hover:shadow-[0_18px_42px_rgba(20,70,48,0.1)] ${
                 visible ? "translate-y-0 opacity-100" : "translate-y-8 opacity-0"
               }`}
@@ -214,6 +215,11 @@ export default function Services() {
 
                 <Link
                   href={item.href}
+                  onClick={(event) => {
+                    if (smoothScrollToHref(item.href)) {
+                      event.preventDefault();
+                    }
+                  }}
                   className="group/link mt-5 inline-flex w-fit items-center gap-2 text-[14px] font-semibold text-[#5B8E2E] transition-colors duration-200 hover:text-[#144630] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#144630]"
                 >
                   <svg

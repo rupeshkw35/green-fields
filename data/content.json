@@ -41,10 +41,7 @@
         "variants": {
           "NexOilGasHero1": {
             "eyebrow": "HEALTHY SOIL • BETTER FOOD • A GREENER FUTURE",
-            "titleLines": [
-              "Sustainable Farming",
-              "for a Healthier Tomorrow"
-            ],
+            "titleLines": ["Sustainable Farming", "for a Healthier Tomorrow"],
             "description": "We grow nutritious food, restore the land and support farming communities with sustainable, long-term solutions.",
             "primaryButton": {
               "text": "Our Services",
@@ -65,10 +62,7 @@
         "variants": {
           "NexOilGasAbout1": {
             "eyebrow": "ABOUT US",
-            "titleLines": [
-              "Real Farmers.",
-              "Lasting Impact."
-            ],
+            "titleLines": ["Real Farmers.", "Lasting Impact."],
             "description": "GreenFields was founded with a simple belief: healthy soil grows healthy communities. We work side by side with farmers to build more resilient farms, stronger local economies and a greener planet.",
             "image": "/about-farmer.jpg",
             "imageAlt": "Smiling farmer standing in sunlit green fields",
@@ -93,10 +87,7 @@
         "variants": {
           "NexOilGasServices1": {
             "eyebrow": "OUR SERVICES",
-            "titleLines": [
-              "Practical Solutions for",
-              "Thriving Farms"
-            ],
+            "titleLines": ["Practical Solutions for", "Thriving Farms"],
             "description": "From seed to market, we provide the expertise, resources and support farmers need to grow sustainably and profitably.",
             "backgroundAccentImage": "/services-leaf-bg.svg",
             "backgroundAccentAlt": "Decorative botanical foliage",
@@ -117,7 +108,7 @@
                 "imageAlt": "Sunlit rows of healthy green crops growing in dark fertile soil",
                 "icon": "sprout",
                 "linkText": "Learn More",
-                "href": "/services/crop-production",
+                "href": "/#contact",
                 "backLabel": "Back to Services",
                 "ctaText": "Get in Touch",
                 "ctaHref": "/#contact"
@@ -138,7 +129,7 @@
                 "imageAlt": "Agronomist inspecting green crop fields with a digital tablet",
                 "icon": "users",
                 "linkText": "Learn More",
-                "href": "/services/farm-consulting",
+                "href": "/#contact",
                 "backLabel": "Back to Services",
                 "ctaText": "Get in Touch",
                 "ctaHref": "/#contact"
@@ -159,7 +150,7 @@
                 "imageAlt": "Wooden harvest crate filled with freshly picked leafy greens, tomatoes, peppers, and cucumbers",
                 "icon": "plant",
                 "linkText": "Learn More",
-                "href": "/services/sustainable-supply",
+                "href": "/#contact",
                 "backLabel": "Back to Services",
                 "ctaText": "Get in Touch",
                 "ctaHref": "/#contact"
@@ -286,10 +277,7 @@
           "NexOilGasContact1": {
             "image": "/service-crop-production.jpg",
             "imageAlt": "Sunlit green crop rows stretching toward the morning sun",
-            "overlayLines": [
-              "Let's grow",
-              "together!"
-            ],
+            "overlayLines": ["Let's grow", "together!"],
             "eyebrow": "CONTACT US",
             "title": "Get in Touch",
             "description": "Have a question or ready to get started? We'd love to hear from you.",
